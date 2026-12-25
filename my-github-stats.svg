@@ -35,7 +35,7 @@
   </text>
 
   <text x="470" y="30" font-size="14" text-anchor="end">
-    <tspan fill="gray" id="update-date">2026-12-24 04:54 UTC</tspan>
+    <tspan fill="gray" id="update-date">2026-12-25 04:41 UTC</tspan>
   </text>
 
   <line x1="5" y1="35" x2="475" y2="35" stroke="gray" stroke-width="1"/>
